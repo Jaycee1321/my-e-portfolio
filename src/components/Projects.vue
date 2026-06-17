@@ -118,6 +118,111 @@
 	    </div>
 	  </div>
 	</section>
+
+	<section id="art-gallery">
+	   <div class="container-fluid p-5">
+	     <div class="row align-items-center">
+
+	       <!-- Left -->
+	       <div class="col-md-6">
+	         <h1>My Artwork</h1>
+	         <p>
+	           A collection of my digital illustrations and pixel art.
+	           Creating art is another way I express creativity alongside
+	           web development.
+	         </p>
+	       </div>
+
+	       <!-- Right -->
+	       <div class="col-md-5 text-center ms-md-5">
+
+	         <div id="artCarousel"
+	              class="carousel slide"
+	              data-bs-ride="carousel">
+
+	           <div class="carousel-inner">
+
+	             <div class="carousel-item">
+	               <img src="/images/duck2.png" class="d-block w-100">
+	             </div>
+
+	             <div class="carousel-item">
+	               <img src="/images/duck3.png" class="d-block w-100">
+	             </div>
+
+	             <div class="carousel-item">
+	               <img src="/images/duck4.webp" class="d-block w-100">
+	             </div>
+
+	             <div class="carousel-item">
+	               <img src="/images/duck5.webp" class="d-block w-100">
+	             </div>
+
+	             <div class="carousel-item">
+	               <img src="/images/duck6.png" class="d-block w-100">
+	             </div>
+
+	             <div class="carousel-item">
+	               <img src="/images/duck7.png" class="d-block w-100">
+	             </div>
+
+	             <div class="carousel-item">
+	               <img src="/images/duck8.png" class="d-block w-100">
+	             </div>
+
+	             <div class="carousel-item active">
+	               <img src="/images/duck1.png" class="d-block w-100">
+	             </div>
+
+	             <div class="carousel-item">
+	               <img src="/images/Civil 3.gif" class="d-block w-100">
+	             </div>
+
+	             <div class="carousel-item">
+	               <img src="/images/PET 2.gif" class="d-block w-100">
+	             </div>
+
+	             <div class="carousel-item">
+	               <img src="/images/PET 3.gif" class="d-block w-100">
+	             </div>
+
+	             <div class="carousel-item">
+	               <img src="/images/PET 4.gif" class="d-block w-100">
+	             </div>
+
+	             <div class="carousel-item">
+	               <img src="/images/POLICE IAN 32.gif" class="d-block w-100">
+	             </div>
+
+	           </div>
+
+	           <button
+	             class="carousel-control-prev"
+	             type="button"
+	             data-bs-target="#artCarousel"
+	             data-bs-slide="prev">
+
+	             <span class="carousel-control-prev-icon"></span>
+
+	           </button>
+
+	           <button
+	             class="carousel-control-next"
+	             type="button"
+	             data-bs-target="#artCarousel"
+	             data-bs-slide="next">
+
+	             <span class="carousel-control-next-icon"></span>
+
+	           </button>
+
+	         </div>
+
+	       </div>
+
+	     </div>
+	   </div>
+	 </section>
 </template>
 
 
@@ -269,6 +374,76 @@
 	    opacity: 1;
 	    max-height: 300px; /* allow space for full text */
 	    margin-top: 0.5rem;
+	}
+
+	#art-gallery{
+	    background:white;
+	    min-height:100vh;
+	    display:flex;
+	    align-items:center;
+	}
+
+	#art-gallery h1{
+	    color:#dc8696;
+	    font-size:3rem;
+	    font-weight:700;
+	}
+
+	#art-gallery p{
+	    color:#32353a;
+	    font-family:"Poppins",sans-serif;
+	    font-weight:300;
+	    font-size:1.1rem;
+	    line-height:1.7;
+	}
+
+	#art-gallery .carousel{
+	    border-radius:15px;
+	    overflow:hidden;
+
+	    background:linear-gradient(
+	      to right top,
+	      #facdb6,
+	      #ecabc9,
+	      #d1b4d8,
+	      #a4c7ec
+	    );
+
+	    padding:15px;
+
+	    box-shadow:0 8px 20px rgba(0,0,0,.3);
+
+	    animation:fadeInUp 1s ease both;
+	}
+
+	#art-gallery img{
+	    border-radius:12px;
+	    height:500px;
+	    object-fit:cover;
+
+	    transition:transform .3s ease;
+	}
+
+	#art-gallery img:hover{
+	    transform:scale(1.05);
+	}
+
+	.carousel-control-prev-icon,
+	.carousel-control-next-icon{
+	    background-color:rgba(0,0,0,.3);
+	    border-radius:50%;
+	    padding:1.5rem;
+	}
+
+	@keyframes fadeInUp{
+	    from{
+	        opacity:0;
+	        transform:translateY(20px);
+	    }
+	    to{
+	        opacity:1;
+	        transform:translateY(0);
+	    }
 	}
 
 </style>
